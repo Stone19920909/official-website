@@ -140,7 +140,12 @@ const navList = [
   },
   {
     name: '工作机会',
-    path: '/jobchance',
+    path: '/joblist',
+    children: []
+  },
+  {
+    name: '数据统计',
+    path: '/analytics',
     children: []
   },
   {
