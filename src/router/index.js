@@ -103,6 +103,38 @@ const routes = [
         meta: {
           title: '联系我们'
         }
+      },
+      {
+        path: '/joblist',
+        name: 'jobList',
+        component: () => import('@/view/JobList.vue'),
+        meta: {
+          title: '职位列表'
+        }
+      },
+      {
+        path: '/jobdetail/:id',
+        name: 'jobDetail',
+        component: () => import('@/view/JobDetail.vue'),
+        meta: {
+          title: '职位详情'
+        }
+      },
+      {
+        path: '/jobapply/:jobId',
+        name: 'jobApply',
+        component: () => import('@/view/JobApply.vue'),
+        meta: {
+          title: '在线投递简历'
+        }
+      },
+      {
+        path: '/analytics',
+        name: 'analytics',
+        component: () => import('@/view/Analytics.vue'),
+        meta: {
+          title: '数据统计分析'
+        }
       }
     ]
   }
